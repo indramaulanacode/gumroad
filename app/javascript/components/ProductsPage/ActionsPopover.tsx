@@ -93,7 +93,10 @@ const ActionsPopover = ({
   return (
     <>
       <Popover open={open} onOpenChange={setOpen}>
-        <PopoverTrigger aria-label="Open product action menu" className="cursor-pointer all-unset">
+        <PopoverTrigger
+          aria-label="Open product action menu"
+          className="cursor-pointer all-unset focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:outline-solid"
+        >
           <DotsHorizontalRounded className="size-5" />
         </PopoverTrigger>
         <PopoverContent className="border-0 p-0 shadow-none">

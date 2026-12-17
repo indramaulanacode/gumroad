@@ -261,7 +261,10 @@ const CommentContainer = ({ comment, upsertComment, confirmCommentDeletion }: Co
           <div className="ml-auto">
             {comment.is_editable || comment.is_deletable ? (
               <Popover>
-                <PopoverTrigger aria-label="Open comment action menu">
+                <PopoverTrigger
+                  aria-label="Open comment action menu"
+                  className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:outline-solid"
+                >
                   <DotsHorizontalRounded className="size-5" />
                 </PopoverTrigger>
                 <PopoverContent>

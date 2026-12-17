@@ -58,7 +58,9 @@ export const BundleProductItem = ({
       <CartItemEnd className="flex-row items-center gap-4 p-4">
         {bundleProduct.is_quantity_enabled || bundleProduct.variants ? (
           <Popover>
-            <PopoverTrigger className="underline">Configure</PopoverTrigger>
+            <PopoverTrigger className="underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:outline-solid">
+              Configure
+            </PopoverTrigger>
             <PopoverContent>
               <div className="flex w-96 flex-col gap-4">
                 <ConfigurationSelector

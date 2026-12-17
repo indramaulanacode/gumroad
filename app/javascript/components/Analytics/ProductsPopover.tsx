@@ -20,7 +20,7 @@ export const ProductsPopover = ({
   setProducts: React.Dispatch<React.SetStateAction<ProductOption[]>>;
 }) => (
   <Popover>
-    <PopoverTrigger>
+    <PopoverTrigger className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current focus-visible:outline-solid">
       <InputGroup className="whitespace-nowrap">
         <div className="flex-1">Select products...</div>
         <ChevronDown className="size-5" />
